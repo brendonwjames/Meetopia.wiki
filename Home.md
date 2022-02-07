@@ -8,7 +8,7 @@ Meetopia is a forum application that allows users to create events for people to
 
 List of features needed for the Minimum Viable Product (MVP)
 
-## [User Stories](https://github.com/vernfongchao/Catoura/wiki/User-Stories)
+## [User Stories](https://github.com/brendonwjames/Meetopia/wiki/User-Stories)
 
 List of user stories for each feature
 
