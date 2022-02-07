@@ -16,7 +16,3 @@ List of user stories for each feature
 ## [Database Schema](https://github.com/vernfongchao/Catoura/wiki/Database-Schema)
 
 Schema of the PostgresQL database
-
-## [Frontend Routes](https://github.com/vernfongchao/Catoura/wiki/Frontend-Routes)
-
-Routes that return an HTML page that the user can interact with
