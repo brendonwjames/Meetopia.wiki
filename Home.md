@@ -4,7 +4,7 @@ This project is based off of [Meetup](https://www.meetup.com/)
 
 Meetopia is a forum application that allows users to create events for people to join. Users will be able to connect with others based on common interests, and plan both virtual or in-person events for people to attend.
 
-## [Feature List](https://github.com/vernfongchao/Catoura/wiki/MVP-Feature-List)
+## [Feature List](https://github.com/brendonwjames/Meetopia/wiki/Feature-List)
 
 List of features needed for the Minimum Viable Product (MVP)
 
