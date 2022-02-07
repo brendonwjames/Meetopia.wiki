@@ -13,6 +13,6 @@ List of features needed for the Minimum Viable Product (MVP)
 List of user stories for each feature
 
 
-## [Database Schema](https://github.com/vernfongchao/Catoura/wiki/Database-Schema)
+## [Database Schema](https://github.com/brendonwjames/Meetopia/wiki/Database-Schema)
 
 Schema of the PostgresQL database
